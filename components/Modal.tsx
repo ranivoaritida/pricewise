@@ -9,7 +9,7 @@ interface Props {
     productId: string
 }
 
-const Modal = ({productId }: Props) => {
+const Modal = ({ productId }: Props) => {
 
     let [isOpen, setIsOpen] = useState(true)
 
